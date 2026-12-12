@@ -1,7 +1,7 @@
 ! Title: Miscellaneous
 ! Description: Collection of cosmetic filters that improve various websites
 ! Version: 0.0.1
-! Last modified: 2026-11-24
+! Last modified: 2026-12-12
 ! Expires: 2 weeks (update frequency)
 ! Homepage: https://github.com/fionn/ubo-filters
 
@@ -31,6 +31,9 @@ github.com##button[data-testid="open-in-copilot-agent-button"]:upward(div[data-t
 github.com##a[href="/settings/copilot"] svg.octicon-copilot:upward(li[class*="prc-ActionList-ActionListItem"])
 github.com##button[aria-label="Your organization can pay for GitHub Copilot"]:upward(div[class="react-code-size-details-in-header"])
 github.com##span[class*="CopilotAppOpenAction-module"]:upward(button[class*=prc-ActionList-ActionListContent])
+
+! Remove "Agents" tab
+github.com##nav > ul > li:has(a[data-tab-item="agents"])
 
 dash.cloudflare.com##span:has-text(Onboard your agent to Cloudflare):upward(button)
 
