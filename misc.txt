@@ -25,16 +25,6 @@ www.newyorker.com##.paywall-bar__expanded.paywall-bar__wrapper
 
 objective-see.com##.blogContent > div:nth-of-type(4)
 
-! Remove "Code with agent mode" button in issues and "Copilot Settings" in dropdown.
-! From https://gist.github.com/Swyter/7b7da983f5dd025229d116b8468cea99.
-github.com##button[data-testid="open-in-copilot-agent-button"]:upward(div[data-testid="sidebar-section"])
-github.com##a[href="/settings/copilot"] svg.octicon-copilot:upward(li[class*="prc-ActionList-ActionListItem"])
-github.com##button[aria-label="Your organization can pay for GitHub Copilot"]:upward(div[class="react-code-size-details-in-header"])
-github.com##span[class*="CopilotAppOpenAction-module"]:upward(button[class*=prc-ActionList-ActionListContent])
-
-! Remove "Agents" tab
-github.com##nav > ul > li:has(a[data-tab-item="agents"])
-
 dash.cloudflare.com##span:has-text(Onboard your agent to Cloudflare):upward(button)
 
 stackoverflow.com##.js-use-with-ai-button

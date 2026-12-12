@@ -21,6 +21,9 @@ In brief: uBlock Origin > Dashboard > Filter list > Import... and add the URL(s)
 
 [`https://raw.githubusercontent.com/fionn/ubo-filters/master/google.txt`](https://raw.githubusercontent.com/fionn/ubo-filters/master/google.txt)
 
+### GitHub
+
+[`https://raw.githubusercontent.com/fionn/ubo-filters/master/github.txt`](https://raw.githubusercontent.com/fionn/ubo-filters/master/github.txt)
 
 ### Miscellaneous
 
