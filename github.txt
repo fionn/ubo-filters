@@ -12,6 +12,7 @@ github.com##a[href="/settings/copilot"] svg.octicon-copilot:upward(li[class*="pr
 
 github.com##button[aria-label="Your organization can pay for GitHub Copilot"]:upward(div[class="react-code-size-details-in-header"])
 github.com##span[class*="CopilotAppOpenAction-module"]:upward(button[class*=prc-ActionList-ActionListContent])
+github.com##ul > li > button[data-telemetry-action="copilot.app_launcher.open_app"]
 
 ! Remove "Agents" tab
 github.com##nav > ul > li:has(a[data-tab-item="agents"])
